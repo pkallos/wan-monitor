@@ -27,7 +27,7 @@
   "devDependencies": {
     "@effect/vitest": "4.1.0",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.23.1",
     "@types/speedtest-net": "^2.1.5",
     "@vitest/coverage-v8": "^5.0.5",
