@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.5
+
+### Patch Changes
+
+- [#473](https://github.com/pkallos/wan-monitor/pull/473) [`4f1a5a5`](https://github.com/pkallos/wan-monitor/commit/4f1a5a50ad6a22f66310e0d1af20c47a6aff4db8) Thanks [@pkallos](https://github.com/pkallos)! - Update Effect to 4.2, Foldkit to 0.171, Vite to 8.4 and lucide to 1.91.
+
 ## 1.5.4
 
 ### Patch Changes
