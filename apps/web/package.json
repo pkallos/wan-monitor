@@ -15,16 +15,16 @@
     "format:check": "biome format ."
   },
   "dependencies": {
-    "@effect/platform-browser": "4.2.1",
+    "@effect/platform-browser": "4.2.2",
     "@foldkit/ui": "0.171.1",
     "@fontsource-variable/figtree": "^5.3.1",
     "echarts": "^6.1.0",
-    "effect": "4.2.1",
+    "effect": "4.2.2",
     "foldkit": "0.171.1",
     "lucide": "^1.91.0"
   },
   "devDependencies": {
-    "@effect/vitest": "4.2.1",
+    "@effect/vitest": "4.2.2",
     "@foldkit/vite-plugin": "0.29.1",
     "@tailwindcss/vite": "^4.3.4",
     "@types/node": "^24.19.5",
